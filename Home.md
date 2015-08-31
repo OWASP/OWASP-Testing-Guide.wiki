@@ -1,1 +1,1 @@
-![OTG v4 Front Cover](https://www.owasp.org/index.php/File:OWTGv4_Cover.png)
+![](https://www.owasp.org/images/a/a7/OWTGv4_Cover.png)
