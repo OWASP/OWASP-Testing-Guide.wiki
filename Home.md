@@ -1,1 +1,1 @@
-Welcome to the OWASP-Testing-Guide wiki!
+![OTG v4 Front Cover](https://www.owasp.org/index.php/File:OWTGv4_Cover.png)
